@@ -1,0 +1,46 @@
+[
+  {
+    "id": "INS-1771761628240",
+    "toolId": "COM-001",
+    "toolName": "Air Duster Gun",
+    "toolCodeId": "TC-003",
+    "toolCodeKode": "ADG-003",
+    "toolCodeDetail": "Air Duster Gun Heavy Duty (Ingersoll Rand)",
+    "category": "Common Tools",
+    "inspectorId": "INS-001",
+    "inspectorName": "Ahmad Santoso",
+    "locationId": "LOC-002",
+    "locationName": "Workshop B - Bengkel Kecil",
+    "date": "2026-02-22",
+    "time": "20:00",
+    "results": [
+      {
+        "komponen": "Kondisi fisik alat",
+        "kriteria": "Tidak retak, tidak rusak, tidak berkarat",
+        "status": "ok"
+      },
+      {
+        "komponen": "Fungsi alat",
+        "kriteria": "Berfungsi normal, tidak macet",
+        "status": "ok"
+      },
+      {
+        "komponen": "Kebersihan alat",
+        "kriteria": "Bersih dari debu, oli, dan kotoran",
+        "status": "ok"
+      },
+      {
+        "komponen": "Keamanan penggunaan",
+        "kriteria": "Tidak ada bagian tajam yang berbahaya",
+        "status": "ok"
+      },
+      {
+        "komponen": "Kelengkapan alat",
+        "kriteria": "Semua bagian lengkap dan terpasang",
+        "status": "ok"
+      }
+    ],
+    "overallStatus": "layak",
+    "notes": ""
+  }
+]

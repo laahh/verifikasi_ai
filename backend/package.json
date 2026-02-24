@@ -1,0 +1,19 @@
+{
+  "name": "foto-ai-verifikasi-backend",
+  "version": "1.0.0",
+  "description": "Backend API untuk aplikasi Foto AI Verifikasi - Pemeriksaan Alat",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.42.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}

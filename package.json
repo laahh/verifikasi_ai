@@ -1,0 +1,12 @@
+{
+  "name": "foto-ai-verifikasi",
+  "private": true,
+  "description": "Foto AI Verifikasi - FE + BE satu deployment",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../app && npm install",
+    "build:frontend": "cd app && npm run build",
+    "start": "cd backend && node server.js",
+    "build": "npm run build:frontend",
+    "deploy": "npm run build:frontend && npm run start"
+  }
+}

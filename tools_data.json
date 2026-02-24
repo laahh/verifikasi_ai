@@ -1,0 +1,3131 @@
+{
+  "tools": [
+    {
+      "id": "COM-001",
+      "nama": "Air Duster Gun",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-002",
+      "nama": "Air Rachet Wrench",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-003",
+      "nama": "Buffing Wheel",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-004",
+      "nama": "Cable Hanger",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-005",
+      "nama": "Car Light Tester",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-006",
+      "nama": "Grinding Chip Ball",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-007",
+      "nama": "Chisel (Pahat)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-008",
+      "nama": "Circlip Plier / Snap Ring Plier",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-009",
+      "nama": "Cutting Disc (Cakram potong)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-010",
+      "nama": "DOME RASP",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-011",
+      "nama": "Extension (Socket Wrench",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-012",
+      "nama": "Fress Gun",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-013",
+      "nama": "Gapit",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-014",
+      "nama": "Gergaji (Kayu dan Besi)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-015",
+      "nama": "Gergaji Keyhole Saw",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-016",
+      "nama": "Gergaji Koping (Coping Saw)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-017",
+      "nama": "Hand Reamer",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-018",
+      "nama": "Tap Wrench Set",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-019",
+      "nama": "Hand Tap",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-020",
+      "nama": "Handle Socket",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-021",
+      "nama": "Hexagonal Key (Kunci L Hexagon)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-022",
+      "nama": "Kikir",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-023",
+      "nama": "Kunci Inggris (Adjustable Wrench)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-024",
+      "nama": "Kunci Pas (Open Spanner)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-025",
+      "nama": "Kunci Ring (End Ring Spanner)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-026",
+      "nama": "Kunci Socket",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-027",
+      "nama": "Machinist File",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-028",
+      "nama": "Magnetic Tools",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-029",
+      "nama": "Manual Grease Gun",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-030",
+      "nama": "Meteran",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-031",
+      "nama": "Obeng (Plus dan Minus)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-032",
+      "nama": "Obeng Offset (Offset Screwdriver)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-033",
+      "nama": "Obeng Spiral/Obeng Ketuk (Impact",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-034",
+      "nama": "Obeng Udara",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-035",
+      "nama": "Kunci Saringan Oli (Oil Filter",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-036",
+      "nama": "Palu Bulat / Palu Konde (Ball Peen",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-037",
+      "nama": "Palu Paku (Nail Hammer/Claw",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-038",
+      "nama": "Palu Karet (Rubber Mallet)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-039",
+      "nama": "Palu Tembaga (Choper Hammer)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-040",
+      "nama": "Palu Terak (Chipping Hammer)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-041",
+      "nama": "Pipe Wrench (Kunci Pipa)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-042",
+      "nama": "Portable Lamp (Lampu Portabel /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-043",
+      "nama": "Puller / Tracker (Penarik Komponen",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-044",
+      "nama": "Punches (Alat Penitik / Penanda /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-045",
+      "nama": "Ratchet Wrench (Kunci Soket",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-046",
+      "nama": "Ragum (Bench Vise / Mesin Catok)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-047",
+      "nama": "Rivet Manual (Manual Rivet Tool /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-048",
+      "nama": "Rotary Gouges (Mata Ukir Putar /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-049",
+      "nama": "Scraper (Sekrap Tangan)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-050",
+      "nama": "Sikat Kawat (Wire Brush)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-051",
+      "nama": "Slogging Tools (Kunci Slogging /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-052",
+      "nama": "Tang Crimping (Crimping Plier",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-053",
+      "nama": "Tapered Reamer / Rose Reamer",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-054",
+      "nama": "Tespen (Test Pen / Voltage Tester)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-055",
+      "nama": "Tyre Lever (Tuas Ban / Tire Iron /",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-056",
+      "nama": "Universal Joint (UJ / Cardan Joint)",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-057",
+      "nama": "Valve Spring Compressor",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "COM-058",
+      "nama": "Vice Grip / Locking Plier (Tang",
+      "kategori": "Common Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Keamanan penggunaan",
+          "kriteria": "Tidak ada bagian tajam yang berbahaya"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian lengkap dan terpasang"
+        }
+      ]
+    },
+    {
+      "id": "SPE-059",
+      "nama": "Air Gauge Meter",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-060",
+      "nama": "Alumnium Level (Waterpass / Spirit",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-061",
+      "nama": "AVO Meter (Multimeter",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-062",
+      "nama": "Battery Analyzer / Battery Tester",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-063",
+      "nama": "Standarisasi",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-064",
+      "nama": "Bearing Induction Heater",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-065",
+      "nama": "Dial Bore Gauge (Jam Ukur",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-066",
+      "nama": "Galvanometer",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-067",
+      "nama": "Gas Gauge Meter (Manometer Gas /",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-068",
+      "nama": "Kunci Pipa Segitiga (Triangular",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-069",
+      "nama": "L ine Boring Machine / Mesin Bor",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-070",
+      "nama": "Micrometer (Mikrometer Sekrup)",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-071",
+      "nama": "Multimeter / Multi Tester",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-072",
+      "nama": "Nozzle Tester / Fuel Injector Tester /",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-073",
+      "nama": "Oil Pressure Gauge / Oil Gauge",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-074",
+      "nama": "R AD Torque Tools (RAD",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-075",
+      "nama": "Tools Install Front Seal Engine",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-076",
+      "nama": "Melepas dan memasang rotary bit dari head drive rig bor",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-077",
+      "nama": "Torque Wrench Multiplier",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-078",
+      "nama": "Digital Torque Wrench",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-079",
+      "nama": "Ultrasonic Thickness Gauge",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SPE-080",
+      "nama": "Vernier Caliper / Sigmat / Jangka",
+      "kategori": "Special Tools",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Akurasi/kalibrasi",
+          "kriteria": "Akurat, dalam masa kalibrasi valid"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal sesuai spesifikasi"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu, oli, dan kotoran"
+        },
+        {
+          "komponen": "Kelengkapan alat",
+          "kriteria": "Semua bagian dan aksesoris lengkap"
+        }
+      ]
+    },
+    {
+      "id": "SMA-081",
+      "nama": "Air Chisel (Pahat Udara / Pneumatic",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-082",
+      "nama": "Kompresor Udara Tipe Piston",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-083",
+      "nama": "Portable Diesel Rotary Screw",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-084",
+      "nama": "Rotary Screw Compressor with Tank",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-085",
+      "nama": "A ir Sander (Amplas Udara / Pneumatic",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-086",
+      "nama": "Bench Grinder (Gerinda Bangku)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-087",
+      "nama": "Chainsaw Portable (Gergaji Mesin",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-088",
+      "nama": "Chainsaw (Gergaji Mesin)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-089",
+      "nama": "Cordless Drill / Bor Baterai",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-090",
+      "nama": "Cordless Wrench (Kunci Baterai / Impact",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-091",
+      "nama": "Die Grinder (Rotary Tool)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-092",
+      "nama": "Cordless Circular Saw (Gergaji Bundar",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-093",
+      "nama": "Electric Nutrunner",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-094",
+      "nama": "Electric Spray Gun",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-095",
+      "nama": "Extruder Gun (Plastic Extrusion",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-096",
+      "nama": "Finishing Sander (Alat Amplas Listrik)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-097",
+      "nama": "Gergaji JIG Listrik Portable (Electric",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-098",
+      "nama": "Angle Grinder (Gerinda Sudut)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-099",
+      "nama": "Glass Cutter (Pemotong Kaca Manual /",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-100",
+      "nama": "Hi Torque Tool (Alat Torsi Tinggi)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-101",
+      "nama": "Heat Gun (Pistol Panas Elektrik)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-102",
+      "nama": "Hydraulic Press",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-103",
+      "nama": "Hydraulic Pressure Machine",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-104",
+      "nama": "Impact Wrench (Kunci Torsi",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-105",
+      "nama": "Infra Red Blower",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-106",
+      "nama": "Mesin Bor Duduk (Drill Press)",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-107",
+      "nama": "Mesin Bor Magnet (Magnetic Drill",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-108",
+      "nama": "Mesin Bor Tanah (Earth Auger / Soil",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-109",
+      "nama": "Mesin Las Listrik Inverter (Inverter",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-110",
+      "nama": "Mesin Las Diesel (Diesel Welding",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    },
+    {
+      "id": "SMA-111",
+      "nama": "Mesin Las Pipa HDPE (HDPE Pipe",
+      "kategori": "Small Equipment",
+      "checklist": [
+        {
+          "komponen": "Kondisi fisik alat",
+          "kriteria": "Tidak retak, tidak rusak, tidak berkarat"
+        },
+        {
+          "komponen": "Kabel dan koneksi",
+          "kriteria": "Tidak sobek, tidak terkelupas, koneksi aman"
+        },
+        {
+          "komponen": "Fungsi alat",
+          "kriteria": "Berfungsi normal, tidak ada suara abnormal"
+        },
+        {
+          "komponen": "Sakelar/tombol",
+          "kriteria": "Responsif, tidak macet"
+        },
+        {
+          "komponen": "Kebersihan alat",
+          "kriteria": "Bersih dari debu dan kotoran"
+        },
+        {
+          "komponen": "Pelindung/safety guard",
+          "kriteria": "Terpasang dengan baik dan kuat"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    "Common Tools",
+    "Special Tools",
+    "Small Equipment"
+  ],
+  "total_tools": 111
+}
