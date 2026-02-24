@@ -1,12 +1,22 @@
 {
   "name": "foto-ai-verifikasi",
   "private": true,
-  "description": "Foto AI Verifikasi - FE + BE satu deployment",
+  "description": "Foto AI Verifikasi - Node.js app (FE + BE satu deployment)",
+  "type": "module",
+  "main": "server.js",
   "scripts": {
-    "install:all": "cd backend && npm install && cd ../app && npm install",
-    "build:frontend": "cd app && npm run build",
-    "start": "cd backend && node server.js",
-    "build": "npm run build:frontend",
-    "deploy": "npm run build:frontend && npm run start"
+    "install:all": "npm install && cd app && npm install",
+    "build": "cd app && npm run build",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:client": "cd app && npm run dev",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.42.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
   }
 }
